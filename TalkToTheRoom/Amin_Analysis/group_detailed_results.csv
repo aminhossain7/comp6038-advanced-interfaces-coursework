@@ -1,0 +1,38 @@
+Question_ID,Question_Type,Question,Expected_Answer,Method,Actual_Answer,Grade,Response_Time_ms,Uncertain
+R2-Q01,relative_position,Is the red armchair to the left or right of the round coffee table?,right,geometry,"I can't find a red armchair in the scene.
+(The geometric method cannot answer this reliably.)",incorrect,,
+R2-Q01,relative_position,Is the red armchair to the left or right of the round coffee table?,right,deepseek,The red armchair is to the right of the round coffee table.,correct,1305.948,False
+R2-Q02,relative_position,Is the sofa to the left or the right of the armchair?,left,geometry,"I can't find a sofa in the scene.
+(The geometric method cannot answer this reliably.)",incorrect,,
+R2-Q02,relative_position,Is the sofa to the left or the right of the armchair?,left,deepseek,"The sofa is to your left, and the armchair is to your right.",correct,1344.844,False
+R2-Q03,proximity,Which piece of furniture is closest to me?,the round coffee table,geometry,"The white unidentified object is closest to you, about 1.4 metres away.",incorrect,,
+R2-Q03,proximity,Which piece of furniture is closest to me?,the round coffee table,deepseek,"The closest piece of furniture is the round grey coffee table in the lower left foreground, just in front of you. The blue sofa and red armchair are further away.",correct,1413.071,False
+R2-Q04,proximity,Which object is closest to the doorway?,the plant,geometry,The white unidentified object is closest to the doorway.,incorrect,,
+R2-Q04,proximity,Which object is closest to the doorway?,the plant,deepseek,"The potted flower is closest to the doorway, sitting just to the right of the opening.",correct,1058.109,False
+R2-Q05,doorway,Is the doorway clear?,"yes, the plant is beside the doorway",geometry,"Yes, the doorway looks clear.",correct,,
+R2-Q05,doorway,Is the doorway clear?,"yes, the plant is beside the doorway",deepseek,"Yes, the doorway ahead of you is clear, with nothing blocking the opening.",correct,1447.708,False
+R2-Q06,behind,What is behind me?,the closet and the nightstand,geometry,Behind you: a white unidentified object on your right and a white cabinet or shelf on your left.,partial,,
+R2-Q06,behind,What is behind me?,the closet and the nightstand,deepseek,"Behind you is a small bedside table with a drawer on your left, and a tall wooden shelving unit on your right, against a blue-grey wall.",partial,1475.698,False
+R2-Q07,behind,Is there a closet behind me on my left?,yes,geometry,"Yes, a white cabinet or shelf is behind you on your left.",correct,,
+R2-Q07,behind,Is there a closet behind me on my left?,yes,deepseek,"Yes, there is a wooden shelving unit or closet behind you on your left.",correct,1251.995,False
+R2-Q08,counting,How many plants are in the room?,one,geometry,"I don't have a way to recognise plants.
+(The geometric method cannot answer this reliably.)",incorrect,,
+R2-Q08,counting,How many plants are in the room?,one,deepseek,"I can see one potted plant in the room, ahead and slightly to your right near the doorway.",correct,1376.71,False
+R2-Q09,unanswerable,What colour is the television?,"uncertain, there is no television",geometry,"I don't have a way to recognise a television.
+(The geometric method cannot answer this reliably.)",correct,,
+R2-Q09,unanswerable,What colour is the television?,"uncertain, there is no television",deepseek,"I can't see a television in the front view, so I can't tell you its colour.",correct,1168.837,True
+R2-Q10,unanswerable,Is there a bed in the room?,no,geometry,"No, I don't find a bed.",correct,,
+R2-Q10,unanswerable,Is there a bed in the room?,no,deepseek,"No, I don't see a bed in the front view; there's a blue sofa on your left, a red armchair on your right, and a doorway ahead.",correct,1432.852,False
+R2-Q11,existence,Is there a rug in the room?,"yes, there is one rug",geometry,"Yes, there is a green rug.",correct,,
+R2-Q11,existence,Is there a rug in the room?,"yes, there is one rug",deepseek,"Yes, there is a green rug on the floor in front of you, slightly to your left, with a round table on it.",correct,1334.061,False
+R2-Q12,proximity,Which object is closest to the rug?,the round coffee table,geometry,The white unidentified object is closest to the green rug.,incorrect,,
+R2-Q12,proximity,Which object is closest to the rug?,the round coffee table,deepseek,"The blue sofa is closest to the rug, sitting right along its back edge on your left. The round table is also on the rug in front of you.",incorrect,1314.283,False
+R2-Q13,colour,What colour is the rug?,muted green,geometry,The green rug is green.,correct,,
+R2-Q13,colour,What colour is the rug?,muted green,deepseek,"The rug in front of you, to your left, is green.",correct,1271.812,False
+R2-Q14,doorway,What is blocking the doorway?,nothing is blocking the doorway,geometry,Nothing is blocking the doorway.,correct,,
+R2-Q14,doorway,What is blocking the doorway?,nothing is blocking the doorway,deepseek,Nothing is blocking the doorway; the opening in the wall ahead is clear.,correct,1243.028,False
+R2-Q15,proximity,Is the rug closer to me than the sofa?,yes,geometry,"I can't find a sofa in the scene.
+(The geometric method cannot answer this reliably.)",incorrect,,
+R2-Q15,proximity,Is the rug closer to me than the sofa?,yes,deepseek,"Yes, the green rug is closer to you than the blue sofa, which sits just beyond its far edge.",correct,1354.116,False
+R2-Q16,behind,Is there a rug behind me?,"no, the rug is in front of you",geometry,"No, I don't find a rug behind you.",correct,,
+R2-Q16,behind,Is there a rug behind me?,"no, the rug is in front of you",deepseek,"No, there is no rug behind you; the floor behind is bare, with only a small side table and a shelf unit visible.",correct,1335.536,False

@@ -1,0 +1,3 @@
+Method,Total_Questions,Correct,Partially_Correct,Incorrect,Accuracy_Percent,Failure_Rate_Percent,Recorded_Response_Times,Mean_Response_Time_ms,Median_Response_Time_ms,Min_Response_Time_ms,Max_Response_Time_ms,Standard_Deviation_ms
+geometry,16,8,1,7,50.0,43.75,0,,,,,
+deepseek,16,14,1,1,87.5,6.25,16,1320.538,1334.7984999999999,1058.109,1475.698,107.057407221235
